@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bonz.ai booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+    <!-- HEADER -->
+    <header>
+        <nav class="header-nav">
+            <img src="/assets/assets/logo/bonz.ai-logo-black-landscape.png" alt="hotel logo" class="header-nav__logo">
+            <ul class="header-nav__links">
+                <li><a href="index.html" class="header-nav__menu">Home</a></li>
+                <li><a href="#" class="header-nav__menu">Log in</a></li>
+                <li><a href="about.html" class="header-nav__menu">About</a></li>
+                <li><a href="booking.html" class="header-nav__booking">Book your stay</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="booking">
+        <h1 class="booking__title">Book your room</h1>
+        <form class="booking__form">
+            <section class="booking__field">
+            <label for="checkin">Check in</label>
+            <input type="date" id="checkin" name="checkin">
+            <section class="booking__field">
+            <label for="checkout">Check out</label>
+            <input type="date" id="checkout" name="checkout">
+            </section>
+            <section class="booking__field">
+            <label for="guests">Number of guests</label>
+            <input type="number" id="number" name="number">
+            <button class="button" type="submit">Find your room!</button>
+            </section>
+        </form>
+    </section>
+    <main class="main"></main>
+        <section class="main__rooms">
+
+        </section>
+    </main>
+    </div>
+</body>
+</html>

@@ -2,10 +2,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-    --bg-dark-green: #4A5A3A;
+    --bg-dark-brown: #443627;
     --bg-dark-beige: #C7B299;
-    --bg-light-beige: #f1e9dc;
-    --bg-dark-brown: #5C3A28;
+    --bg-light-beige: #f2e7d8;
+    --bg-beige: #e0d0b4;
+    --bg-brown: #5C3A28;
     --bg-grey: #626970;
 }
 
@@ -17,42 +18,46 @@
 
 body {
     background-color: var(--bg-dark-beige);
-    
+
 }
 
 .wrapper {
-    width: 1440px;
+    max-width: 1440px;
+    width: 100%;
     margin: auto;
     background-color: var(--bg-light-beige);
     box-shadow: 3px 3px 8px 3px rgba(65, 65, 65, 0.5);
 }
 
-        
+
 .header-nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
     padding: 1rem 2rem;
 
     .header-nav__logo {
-        width: 18rem;
+        width: 12rem;
         height: auto;
         padding: 2rem;
+
         }
 
     .header-nav__links {
         display: flex;
+        flex-wrap: wrap;
         gap: 1.5rem;
         list-style: none;
         font-family: "Montserrat", sans-serif;
-        
+
         .header-nav__menu {
             padding: 0.5rem 1rem;
             font-size: 1.3rem;
             text-decoration: none;
             border: 2px solid var(--bg-dark-brown);
             border-radius: 10px;
-            color: var(--bg-dark-brown);
+            color: var(--bg-brown);
 
             }
 
@@ -60,17 +65,17 @@ body {
             padding: 0.5rem 1rem;
             font-size: 1.3rem;
             text-decoration: none;
-            border: 2px solid var(--bg-dark-brown);
+            border: 2px solid var(--bg-brown);
             border-radius: 10px;
             color: var(--bg-light-beige);
             background-color: var(--bg-dark-brown);
 
-        }   
+        }
     }
 }
 
 .hero {
-
+    position: relative;
 
     .hero__image {
         width: 100%;
@@ -112,7 +117,7 @@ body {
         left: 50%;
         transform: translate(-50%, -50%);
         color: var(--bg-light-beige);
-        background: var(--bg-dark-green);
+        background: var(--bg-dark-brown);
         padding: 20px;
         border-radius: 10px;
         font-size: 1.2rem;
@@ -123,12 +128,12 @@ body {
 main {
 
     .main__title {
-    padding-top: 4rem;
-    padding-bottom: 1rem;
-    display: flex;
-    justify-content: center;
-    font-family: "Inter", sans-serif;
-    font-size: 3rem;
+        padding-top: 4rem;
+        padding-bottom: 1rem;
+        display: flex;
+        justify-content: center;
+        font-family: "Inter", sans-serif;
+        font-size: 3rem;
 
     }
 
@@ -140,11 +145,11 @@ main {
     }
 
     .cards {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem;
-    padding: 2rem;
-    border-radius: 55px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        padding: 2rem;
+        border-radius: 55px;
 
     }
 
@@ -155,10 +160,10 @@ main {
     }
 
     .card__image {
-        width: 20rem;
+        width: 100%;
         height: 25rem;
         object-fit: cover;
-        display: block;
+
     }
 
     .card__title {
@@ -178,13 +183,254 @@ main {
         bottom: 60%;
         left: 10%;
         padding: .5rem;
-        border-radius: 5px;        
+        border-radius: 5px;
         color: var(--bg-light-beige);
         font-size: 1rem;
         font-family: "Inter", sans-serif;
         background: rgba(9, 0, 0, 0.4);
-        
+
     }
 }
 
+.main-second__title {
+    padding-top: 4rem;
+    padding-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    font-family: "Inter", sans-serif;
+    font-size: 3rem;
+    color: var(--bg-light-beige);
+    background-color: var(--bg-dark-brown);
+}
 
+.main-second__text {
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    font-family: "Inter", sans-serif;
+    font-size: 2rem;
+    color: var(--bg-light-beige);
+    background-color: var(--bg-dark-brown);
+}
+
+.second-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    background-color: var(--bg-dark-brown);
+    gap: 2rem;
+    padding: 2rem;
+
+
+    .second-card {
+        border-style: solid;
+        border-color: var(--bg-brown);
+        border-radius: 8px;
+        gap: 2rem;
+        padding: 2rem;
+        background-color: var(--bg-light-beige);
+    }
+
+    .second-card__number {
+        font-size: 3rem;
+        font-family: "Inter", sans-serif;
+        color: var(--bg-dark-brown)
+    }
+
+    .second-card__title {
+        font-size: 1.5rem;
+        font-family: "Inter", sans-serif;
+        margin-bottom: 1rem;
+    }
+
+    .second-card__text {
+        font-size: 1.1rem;
+        font-family: "Inter", sans-serif;
+        margin-top: 3rem;
+        margin-bottom: 3rem;
+    }
+}
+
+.main-info {
+    gap: 2rem;
+    align-items: start;
+    padding: 3rem;
+    width: 100%;
+
+    .main-info__title {
+        padding-left: 2rem;
+        padding-top: 1rem;
+        font-family: "Inter", sans-serif;
+        font-size: 3rem;
+        text-align: left;
+        max-width: 90%;
+        color: var(--bg-dark-brown);
+    }
+
+    .main-info__opening {
+        padding-left: 2rem;
+        padding-top: 1rem;
+        font-family: "Inter", sans-serif;
+        font-size: 2rem;
+        text-align: left;
+        max-width: 90%;
+        color: var(--bg-dark-brown);
+
+    }
+
+    .main-info__about {
+        padding-left: 2rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        font-family: "Inter", sans-serif;
+        font-size: 1.5rem;
+        text-align: left;
+        max-width: 90%;
+        color: var(--bg-dark-brown);
+    }
+
+    .main-info__image {
+        width: 100%;
+        height: 100%;
+        border-radius: 8px;
+        object-fit: cover;
+    }
+
+    .button {
+        position: absolute;
+        margin: 50rem auto;
+        color: var(--bg-light-beige);
+        background: var(--bg-dark-brown);
+        padding: 20px;
+        border-radius: 10px;
+        font-size: 1.2rem;
+        font-family: "Montserrat", sans-serif;
+    }
+}
+
+footer {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    box-shadow: 3px 3px 8px 3px rgba(65, 65, 65, 0.5);
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        background-color: var(--bg-beige);
+
+        .footer__logo {
+            width: 15rem;
+            margin: 5rem;
+
+        }
+
+    .footer__contact {
+        font-family: "Inter", sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        color: var(--bg-dark-brown);
+
+        h2 {
+            font-size: 2rem;
+        }
+
+        p {
+            font-size: 1.2rem;
+        }
+
+    }
+
+    .footer__links {
+        font-family: "Inter", sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        color: var(--bg-dark-brown);
+
+        .footer__link {
+            text-decoration: none;
+            font-size: 1.2rem;
+
+        }
+
+        h2 {
+            font-size: 2rem;
+        }
+
+    }
+
+        .footer__rights {
+            align-items: center;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            color: var(--bg-dark-brown);
+
+            h2 {
+                font-family: "Inter", sans-serif;
+            }
+
+            p {
+                font-family: "Inter", sans-serif;
+            }
+        }
+    }
+}
+
+.booking {
+    background-color: var(--bg-beige);
+    padding: 4rem 2rem;
+
+    .booking__title {
+        text-align: center;
+        font-family: "Inter", sans-serif;
+        font-size: 3rem;
+        margin-bottom: 2rem;
+        color: var(--bg-dark-brown);
+    }
+
+    .booking__form {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+        font-family: "Inter", sans-serif;
+        font-size: 2rem;
+        color: var(--bg-light-beige);
+        border-style: solid;
+        padding: 2rem;
+        border-radius: 10px;
+        background-color: var(--bg-dark-brown);
+        
+    }
+
+        .booking__field {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5rem;
+
+    }
+
+    .button {
+        padding: 1rem;
+        border-radius: 10px;
+        color: var(--bg-dark-brown);
+        background-color: var(--bg-light-beige);
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.2rem;
+        border: none;
+    }
+}
+
+.booking input {
+    border-radius: 8px;
+    padding: 1rem;
+    width: 11rem;
+    height: 3rem;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    text-align: center;
+
+}
